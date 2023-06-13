@@ -1,4 +1,4 @@
 
 Wiki Bare Metal
 
-Home[Home](foz)
+[Home](https://github.com/geezer66/geezer66.github.io/wiki)
